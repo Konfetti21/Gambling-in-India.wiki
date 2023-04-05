@@ -1,0 +1,1 @@
+Gambling is very popular nowadays. I tried many casinos and finally settled on Aviator. I appreciated the transparency and honesty, as well as great graphics and fast operation of the site. In this regard, I would like to ask a question: how do you choose your favorite casino? What is the most important criterion for you when choosing a casino to gamble in?
